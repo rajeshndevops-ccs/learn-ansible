@@ -1,0 +1,26 @@
+
+{
+   "FirstName": "Rajesh Nagaruru",
+   "LastName": "Nagaruru",
+    "DOB": "1983-14-05",
+    "Addresses": [
+        {
+            "type": "Home"
+            "doorNumber": "1234",
+            "street": "Main Street",    
+            "city": "San Jose",
+            "state": "CA",  
+        }
+        {
+            "type": "Work"
+            "doorNumber": "5678",
+            "street": "Second Street",    
+            "city": "San Francisco",
+            "state": "CA",  
+        }
+    ],
+    "skill": {
+        "Python": "Intermediate",
+        "Java": "Beginner"
+    }
+}

@@ -1,0 +1,10 @@
+<student>
+   <firstName>Rajesh Nagaruru</firstName>
+    <lastName>Nagaruru</lastName>
+    <dob> 1983-14-05 </dob>
+    <address>
+        <street> 1234 Main Street </street>
+        <city> San Jose </city>
+        <state> CA </state>
+        <zip> 95131 </zip>
+</student>

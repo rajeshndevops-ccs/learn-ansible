@@ -1,0 +1,23 @@
+- first_name: Rajesh
+  last_name: Nagaruru
+  dob: 1983-14-05
+  address:
+    street: 1234 Main Street
+    city: San Jose
+    state: CA
+    zip: 95131
+    skills:
+      - Python
+      - Ansible
+     
+- first_name: John
+  last_name: Doe
+  dob: 1990-01-01
+  address:
+     street: 5678 Elm Street
+     city: Los Angeles
+     state: CA
+     zip: 90001
+     skills:
+       - Java
+       - Docker
