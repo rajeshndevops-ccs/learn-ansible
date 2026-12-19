@@ -1,4 +1,4 @@
--name: install and start nginx
+- name: install and start nginx
   hosts: frontend
   connection: local
   tasks:
