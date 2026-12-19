@@ -6,6 +6,6 @@
     trainer: "Rajesh Nagaruru"
     duration: "2 days"
   tasks:
-  - name: print the vars
-  debug:
-      msg: "Iam learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"
+    - name: print the vars
+      debug:
+        msg: "Iam learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"
