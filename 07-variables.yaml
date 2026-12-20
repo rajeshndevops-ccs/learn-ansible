@@ -3,9 +3,9 @@
  connection: local
  vars_files:
    - course.yaml
-tasks:
-  - name: print course information
-    debug:
-      msg: "Iam learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"
-
+ tasks:
+   - name: print task information
+     debug:
+       msg: "Iam learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"   
+              
    
