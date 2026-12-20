@@ -1,0 +1,19 @@
+- name: variables from files
+  hosts: local
+  connection: local
+  vars:
+    - course: "ansible from PLAY"
+  vars_prompt:
+    - name: course
+      prompt: "Please enter the course name"
+      private: false
+      trainer: Rajesh Nagaruru
+      duration: 2 days
+  vars_files:
+    - course.yaml
+  tasks:
+    - name: print course information
+      vars:
+        course: "ansible from TASK"
+      debug:
+        msg: "I am learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"
