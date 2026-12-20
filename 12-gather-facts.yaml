@@ -5,3 +5,13 @@
     - name: print ansible facts
       debug:
         msg: "{{ ansible_facts }}"
+
+- name: print some information from facts
+  hosts: local
+  connection: local
+  tasks:
+    - name: print ansible facts
+      debug:
+        msg: >-
+          I am running on {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_version']
+          }} and the IP address is {{ ansible_facts['all_ipv4_addresses'][0] }}
