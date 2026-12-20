@@ -1,11 +1,11 @@
--name: variables from files
- hosts: local
- connection: local
- vars_files:
-   - course.yaml
- tasks:
-   - name: print task information
-     debug:
-       msg: "Iam learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"   
+- name: variables from files
+  hosts: local
+  connection: local
+  vars_files:
+    - course.yaml
+  tasks:
+    - name: print task information
+      debug:
+        msg: "Iam learning the course: {{ course }}, Trainer: {{ trainer }}, Duration: {{ duration }}"
               
    
